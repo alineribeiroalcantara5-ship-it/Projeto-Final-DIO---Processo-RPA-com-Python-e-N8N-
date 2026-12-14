@@ -107,7 +107,7 @@ O motivo fica em `motivo_invalido` e vai no aviso ao administrador.
 
 ### 1. Importar o workflow
 
-No n8n: **Workflows → Import from File** e selecione `workflow.json`.
+No n8n: **Workflows → Import from File** e selecione `RPA COM PYTHON E N8N - PROJETO FINAL DIO.json`.
 
 ### 2. Credenciais
 
@@ -172,7 +172,7 @@ Em consequência, quem souber a URL do webhook pode enviar dados a ele, e o flux
 
 ### Boas práticas
 
-- **Nunca publique** chaves de API, segredos OAuth, URLs do ngrok ou e-mails reais. O `workflow.json` exportado do n8n não leva os segredos das credenciais, mas confira por e-mails, `instanceId` e dados fixados (`pinData`) antes de subir ao repositório.
+- **Nunca publique** chaves de API, segredos OAuth, URLs do ngrok ou e-mails reais. O `RPA COM PYTHON E N8N - PROJETO FINAL DIO.json` exportado do n8n não leva os segredos das credenciais, mas confira por e-mails, `instanceId` e dados fixados (`pinData`) antes de subir ao repositório.
 - Use dados **fictícios** em testes e prefira domínios de exemplo (como `exemplo.com`), porque endereços como `@email.com` podem existir de verdade.
 - Os dados dos clientes (nome, e-mail, saldo) são enviados à API da Anthropic para gerar o texto. Em uso real com dados pessoais, é preciso base legal e aviso aos titulares, conforme a **LGPD**.
 
@@ -190,7 +190,7 @@ Em consequência, quem souber a URL do webhook pode enviar dados a ele, e o flux
 .
 ├── README.md
 ├── LICENSE
-└── workflow.json   # fluxo exportado do n8n
+└── RPA COM PYTHON E N8N - PROJETO FINAL DIO.json   # fluxo exportado do n8n
 ```
 
 O script Python fica no notebook [extrair_clientes.ipynb](https://github.com/alineribeiroalcantara5-ship-it/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb).
