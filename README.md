@@ -97,8 +97,7 @@ O motivo fica em `motivo_invalido` e vai no aviso ao administrador.
 ## Requisitos
 
 - [n8n](https://n8n.io) (Cloud ou instalado localmente)
-- Material de apoio que pode ser Forkado do repositório público da DIO para acesso a lista de clientes e ao código-fonte RPA (Pyhton) para funcinamento da aplicação.
-- Link do material de apoio : https://colab.research.google.com/github/alineribeiroalcantara5-ship-it/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb#scrollTo=l1P5k7woKJLI
+- Notebook com o código RPA em Python: [abrir no Colab](https://colab.research.google.com/github/alineribeiroalcantara5-ship-it/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb)
 - Python 3 com `requests` e `beautifulsoup4`
 - Conta Google com credencial **OAuth2 do Gmail** (criada no Google Cloud)
 - Chave de API da **Anthropic**, cadastrada como credencial no n8n
@@ -136,6 +135,8 @@ response = requests.post(N8N_WEBHOOK, json={"clientes": clientes}, timeout=30)
 - **Produção:** ative o workflow e use `/webhook/Clientes`.
 
 ## Como testar
+
+> **Atenção:** a página de exemplo usa endereços `@email.com`, que podem existir. Faça o passo 1 antes de executar.
 
 1. No campo *To* do nó **Send a message**, coloque o **seu próprio e-mail** em vez de `{{ $json.para }}`, para não enviar a ninguém por engano.
 2. Execute o workflow e rode o script Python.
@@ -188,13 +189,11 @@ Em consequência, quem souber a URL do webhook pode enviar dados a ele, e o flux
 ```
 .
 ├── README.md
-├── workflow.json          # exportado do n8n (sem dados pessoais)
-├── scripts/
-│   └── enviar_clientes.py # RPA que lê os clientes e chama o webhook
-└── docs/
-    ├── fluxo.png          # print do workflow no n8n
-    └── exemplo-email.png  # exemplo de e-mail gerado (dados fictícios)
+├── LICENSE
+└── workflow.json   # fluxo exportado do n8n
 ```
+
+O script Python fica no notebook [extrair_clientes.ipynb](https://github.com/alineribeiroalcantara5-ship-it/dio-lab-assistente-investimentos-rpa-n8n/blob/main/rpa/extrair_clientes.ipynb).
 
 ## O que este projeto adiciona ao laboratório base
 
